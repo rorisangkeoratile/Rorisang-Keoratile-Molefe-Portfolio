@@ -33,9 +33,8 @@ Primary pitch: **Full Stack Developer**. DevOps, IoT and AI support that story r
 - Languages: Python, JavaScript, Java, C++, SQL.
 - Frontend: React, HTML, CSS, PWAs. Backend: FastAPI, Node.js, Express.js, Jakarta EE, JPA, REST APIs.
 - Data: MySQL, Aiven (cloud MySQL), database design. IoT: ESP32-C6, ultrasonic sensors, Arduino IDE.
-- DevOps & tools: Git, GitHub (branching, PRs, merging, code reviews), GlassFish, NetBeans.
+- DevOps & tools: Git, GitHub (branching, PRs, merging, code reviews), Docker, Render, GitHub Pages & GitHub Actions (deployment tools confirmed by the user, 2026-12-07), GlassFish, NetBeans.
 - AI: LLMs, Google AI Studio. Integrations: Paystack (test environment).
-- **Undecided, do not fill in:** deployment tools (the CV placeholder "[deployment tools, e.g. Docker, Render]") and home language (the CV placeholder "[home language]"). Leave both off until the user supplies them.
 
 ## Brand Commitments
 
@@ -48,8 +47,10 @@ Primary pitch: **Full Stack Developer**. DevOps, IoT and AI support that story r
 - CV (PDF, supplied in conversation, not in the repo). Projects: CivicServe (ICEP), Smart JoJo Tank Monitor (final-year, 10-member team), LesediLink Tshwane (hackathon, 2nd place), Tshwane Bus Services top-up (academic group), TriGuard AI (cybersecurity hackathon, Oct 2026, built in 2 days).
 - Certifications: AWS Foundations of Prompt Engineering (2026), IBM Cybersecurity Fundamentals (2026), AWS Academy Graduate – Cloud Foundations (2025).
 - Education: Diploma in Computer Science (Extended), TUT, 2023–2026; NSC, Princess High School, 2020.
-- Languages: English (fluent), Afrikaans (basic).
-- **Absent, never fabricate:** headshot, project screenshots, live demo URLs, repository links per project, testimonials, metrics (users, uptime, performance numbers), employer logos.
+- Languages: Setswana (home language, confirmed by the user 2026-12-07), English (fluent), Afrikaans (basic).
+- Headshot: slot built on the main board, expecting `assets/profile.jpg` (user will supply). Until then the slot shows the RKM monogram.
+- Tech logos: Simple Icons (CC0), rendered solid white like sign pictograms (user's choice). Tools with no official Simple Icons logo (Jakarta EE, GlassFish, Paystack, Aiven, Google AI Studio, LLMs) stay text-only; never substitute a related brand's logo.
+- **Absent, never fabricate:** project screenshots, live demo URLs, repository links per project, testimonials, metrics (users, uptime, performance numbers), employer logos.
 
 ## Product Principles
 

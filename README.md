@@ -38,6 +38,14 @@ python -m http.server 8000
 3. Under **Build and deployment**, choose **Deploy from a branch**, then pick `main` and `/ (root)`.
 4. The site goes live at `https://<your-username>.github.io/<repo-name>/`.
 
+## Adding your photo
+
+Save a head-and-shoulders photo as `assets/profile.jpg`. A portrait crop (4:5, at least 400 × 500 px) works best. It appears in the frame on the main green sign. Until the file exists, the frame shows the RKM monogram.
+
 ## Updating content
 
 All text lives in `index.html`. To add a project, copy an `<article class="route">` block in the Projects section. Use the `route--wide`, `route--side`, `route--half` and `route--quarter` classes to set how much of the row it spans (7, 5, 6 or 3 of 12 columns).
+
+## Credits
+
+Tech logos come from [Simple Icons](https://simpleicons.org) (CC0) and are embedded as an inline SVG sprite at the top of `index.html`. Each logo is a trademark of its owner. To add one, copy the icon's `<path d="…">` into a new `<symbol id="i-name" viewBox="0 0 24 24">` and reference it with `<svg class="logo"><use href="#i-name"/></svg>`.

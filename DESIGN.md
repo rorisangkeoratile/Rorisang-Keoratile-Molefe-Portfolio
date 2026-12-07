@@ -300,3 +300,9 @@ A 20px black and yellow 135-degree striped strip with a black edge, used only on
 - **Don't** add a second typeface or set headings with positive tracking.
 - **Don't** use font glyphs (middots, arrows, emoji) where the system draws a shape.
 - **Don't** animate more than one sign per section or repeat the flip on re-entry.
+
+
+## Extension: tech logos and portrait (2026-12-07)
+
+- **Logos are pictograms.** Tech logos come from Simple Icons (CC0), are inlined as `<symbol id="i-*">`, and always render in `currentColor`: white on sign faces, green-deep on white marker tabs. Never use brand colours, because that breaks the sign colour code. Logo size is 1.1em in skill lanes, 1.05em in markers and .82em in the Languages row. A tool with no official logo stays text-only, with an empty 1.1em gap so lane text stays aligned. Never borrow a related brand's mark.
+- **Portrait panel.** A 4:5 frame (`.portrait`) on the main direction board, to the right of the name from 461px up and above the name below that. It has the board's own inset rim (5px face, 3px sign-white) and a green-deep ground carrying the RKM monogram until `assets/profile.jpg` exists. The `<img>` removes itself on error, so no broken-image icon ever shows.
