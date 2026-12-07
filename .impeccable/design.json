@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T15:34:49.782Z",
+  "title": "Design System: Rorisang Keoratile Molefe Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "asphalt": {
+        "role": "neutral",
+        "displayName": "Asphalt",
+        "canonical": "#1b1d1c",
+        "oklch": "oklch(22.8% 0.004 165)",
+        "tonalRamp": [
+          "oklch(15% 0.003 165)",
+          "oklch(25% 0.003 165)",
+          "oklch(35% 0.003 165)",
+          "oklch(45% 0.002 165)",
+          "oklch(58% 0.002 165)",
+          "oklch(70% 0.001 165)",
+          "oklch(82% 0.001 165)",
+          "oklch(95% 0.001 165)"
+        ]
+      },
+      "road-ink": {
+        "role": "neutral",
+        "displayName": "Road Ink",
+        "canonical": "#a9ada7",
+        "oklch": "oklch(74.3% 0.010 135)",
+        "tonalRamp": [
+          "oklch(15% 0.002 135)",
+          "oklch(25% 0.003 135)",
+          "oklch(35% 0.004 135)",
+          "oklch(45% 0.006 135)",
+          "oklch(58% 0.007 135)",
+          "oklch(70% 0.009 135)",
+          "oklch(82% 0.009 135)",
+          "oklch(95% 0.007 135)"
+        ]
+      },
+      "sign-white": {
+        "role": "neutral",
+        "displayName": "Sign White",
+        "canonical": "#f3f3ee",
+        "oklch": "oklch(96.3% 0.007 107)",
+        "tonalRamp": [
+          "oklch(15% 0.001 107)",
+          "oklch(25% 0.001 107)",
+          "oklch(35% 0.001 107)",
+          "oklch(45% 0.002 107)",
+          "oklch(58% 0.003 107)",
+          "oklch(70% 0.004 107)",
+          "oklch(82% 0.005 107)",
+          "oklch(95% 0.007 107)"
+        ]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Legend Black",
+        "canonical": "#121312",
+        "oklch": "oklch(18.5% 0.003 145)",
+        "tonalRamp": [
+          "oklch(15% 0.002 145)",
+          "oklch(25% 0.002 145)",
+          "oklch(35% 0.002 145)",
+          "oklch(45% 0.002 145)",
+          "oklch(58% 0.001 145)",
+          "oklch(70% 0.001 145)",
+          "oklch(82% 0.000 145)",
+          "oklch(95% 0.000 145)"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Direction Green",
+        "canonical": "#0a6b3c",
+        "oklch": "oklch(46.5% 0.112 155)",
+        "tonalRamp": [
+          "oklch(15% 0.063 155)",
+          "oklch(25% 0.078 155)",
+          "oklch(35% 0.094 155)",
+          "oklch(45% 0.109 155)",
+          "oklch(58% 0.094 155)",
+          "oklch(70% 0.075 155)",
+          "oklch(82% 0.056 155)",
+          "oklch(95% 0.036 155)"
+        ]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Deep Route Green",
+        "canonical": "#064d2a",
+        "oklch": "oklch(37.1% 0.088 155)",
+        "tonalRamp": [
+          "oklch(15% 0.061 155)",
+          "oklch(25% 0.073 155)",
+          "oklch(35% 0.086 155)",
+          "oklch(45% 0.079 155)",
+          "oklch(58% 0.062 155)",
+          "oklch(70% 0.048 155)",
+          "oklch(82% 0.033 155)",
+          "oklch(95% 0.017 155)"
+        ]
+      },
+      "green-ink": {
+        "role": "primary",
+        "displayName": "Pale Route Ink",
+        "canonical": "#cfe5d7",
+        "oklch": "oklch(90.2% 0.030 158)",
+        "tonalRamp": [
+          "oklch(15% 0.005 158)",
+          "oklch(25% 0.005 158)",
+          "oklch(35% 0.007 158)",
+          "oklch(45% 0.011 158)",
+          "oklch(58% 0.017 158)",
+          "oklch(70% 0.022 158)",
+          "oklch(82% 0.027 158)",
+          "oklch(95% 0.028 158)"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Information Blue",
+        "canonical": "#1d4f9e",
+        "oklch": "oklch(44.1% 0.139 259)",
+        "tonalRamp": [
+          "oklch(15% 0.083 259)",
+          "oklch(25% 0.102 259)",
+          "oklch(35% 0.122 259)",
+          "oklch(45% 0.138 259)",
+          "oklch(58% 0.112 259)",
+          "oklch(70% 0.089 259)",
+          "oklch(82% 0.065 259)",
+          "oklch(95% 0.040 259)"
+        ]
+      },
+      "blue-ink": {
+        "role": "secondary",
+        "displayName": "Pale Information Ink",
+        "canonical": "#d6e2f5",
+        "oklch": "oklch(91.0% 0.029 260)",
+        "tonalRamp": [
+          "oklch(15% 0.004 260)",
+          "oklch(25% 0.004 260)",
+          "oklch(35% 0.006 260)",
+          "oklch(45% 0.010 260)",
+          "oklch(58% 0.016 260)",
+          "oklch(70% 0.021 260)",
+          "oklch(82% 0.025 260)",
+          "oklch(95% 0.027 260)"
+        ]
+      },
+      "yellow": {
+        "role": "tertiary",
+        "displayName": "Temporary Yellow",
+        "canonical": "#f2c300",
+        "oklch": "oklch(83.5% 0.171 91)",
+        "tonalRamp": [
+          "oklch(15% 0.026 91)",
+          "oklch(25% 0.031 91)",
+          "oklch(35% 0.055 91)",
+          "oklch(45% 0.079 91)",
+          "oklch(58% 0.110 91)",
+          "oklch(70% 0.138 91)",
+          "oklch(82% 0.167 91)",
+          "oklch(95% 0.143 91)"
+        ]
+      },
+      "yellow-ink": {
+        "role": "tertiary",
+        "displayName": "Roadworks Ink",
+        "canonical": "#3d3100",
+        "oklch": "oklch(31.7% 0.065 94)",
+        "tonalRamp": [
+          "oklch(15% 0.050 94)",
+          "oklch(25% 0.059 94)",
+          "oklch(35% 0.062 94)",
+          "oklch(45% 0.053 94)",
+          "oklch(58% 0.041 94)",
+          "oklch(70% 0.030 94)",
+          "oklch(82% 0.019 94)",
+          "oklch(95% 0.010 94)"
+        ]
+      },
+      "brown": {
+        "role": "tertiary",
+        "displayName": "Attraction Brown",
+        "canonical": "#6a3a1e",
+        "oklch": "oklch(40.2% 0.079 49)",
+        "tonalRamp": [
+          "oklch(15% 0.051 49)",
+          "oklch(25% 0.062 49)",
+          "oklch(35% 0.073 49)",
+          "oklch(45% 0.074 49)",
+          "oklch(58% 0.060 49)",
+          "oklch(70% 0.046 49)",
+          "oklch(82% 0.033 49)",
+          "oklch(95% 0.018 49)"
+        ]
+      },
+      "brown-ink": {
+        "role": "tertiary",
+        "displayName": "Pale Attraction Ink",
+        "canonical": "#ecd6c6",
+        "oklch": "oklch(89.0% 0.033 58)",
+        "tonalRamp": [
+          "oklch(15% 0.005 58)",
+          "oklch(25% 0.005 58)",
+          "oklch(35% 0.008 58)",
+          "oklch(45% 0.013 58)",
+          "oklch(58% 0.019 58)",
+          "oklch(70% 0.024 58)",
+          "oklch(82% 0.030 58)",
+          "oklch(95% 0.030 58)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Name on the main direction board only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section names beside their km post."
+      },
+      "title": {
+        "displayName": "Sign Title",
+        "purpose": "Project, role and qualification names on signs."
+      },
+      "destination": {
+        "displayName": "Destination",
+        "purpose": "Arrowed destination and contact rows with tabular distances."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text; section intros on asphalt in Road Ink."
+      },
+      "sign-copy": {
+        "displayName": "Sign Copy",
+        "purpose": "Sentences and lists on sign faces."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tech markers, role lines, year tabs; uppercase only on sign furniture."
+      },
+      "km-figure": {
+        "displayName": "Km Figure",
+        "purpose": "Km post numerals, tabular."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sign-cast",
+        "value": "0 24px 48px -26px rgba(0, 0, 0, .75), 0 4px 10px -6px rgba(0, 0, 0, .5)",
+        "purpose": "Ambient cast under every board, plate and the odometer."
+      },
+      {
+        "name": "rim",
+        "value": "inset 0 0 0 var(--rim-gap) var(--face), inset 0 0 0 calc(var(--rim-gap) + var(--rim)) var(--rim-c)",
+        "purpose": "Retroreflective inset rim on every sign face."
+      },
+      {
+        "name": "rim-small",
+        "value": "inset 0 0 0 3px <face>, inset 0 0 0 5px <rim>",
+        "purpose": "Thin rim on plates, shield and the nav tab (2px gap / 4px total on km posts and odometer)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All transitions and entrances."
+      },
+      {
+        "name": "unfold",
+        "value": "1.15s; from perspective(1600px) rotateX(-34deg) translateY(-18px), opacity .3, blur 2px",
+        "purpose": "Main board on load, once."
+      },
+      {
+        "name": "flip-up",
+        "value": "1s transform, .8s opacity; from perspective(1600px) rotateX(-38deg), opacity .3",
+        "purpose": "One lead sign per section as it enters view, once; only for signs that start below the fold."
+      },
+      {
+        "name": "slide-in",
+        "value": ".9s, staggered .28s/.4s/.52s; from translateX(28px)",
+        "purpose": "Hero side signs on load."
+      },
+      {
+        "name": "sheen",
+        "value": ".8s background-position",
+        "purpose": "Diagonal light sweep across linked signs on hover/focus."
+      },
+      {
+        "name": "lift",
+        "value": ".45s translateY(-3px)",
+        "purpose": "Linked sign hover."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": ".45s translateX(6-7px)",
+        "purpose": "Arrow moves forward on hover/focus of its row or sign."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "frame",
+        "value": "1360px"
+      },
+      {
+        "name": "wide",
+        "value": "1180px"
+      },
+      {
+        "name": "tablet",
+        "value": "920px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "narrow",
+        "value": "460px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Direction Board",
+      "kind": "card",
+      "refersTo": "board-direction",
+      "description": "Green sign for primary routes: identity, projects, skills.",
+      "html": "<a class=\"ds-board\" href=\"#\"><strong>Projects <svg class=\"ds-arr\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M1 9.2h12.6V3.4L23 12l-9.4 8.6v-5.8H1z\"/></svg></strong><span style=\"color:var(--green-ink)\">5 builds</span></a>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-board{--face:var(--green);--rim-c:var(--sign-white);position:relative;display:block;padding:28px 32px;border-radius:16px;background:var(--face);color:var(--sign-white);text-decoration:none;overflow:hidden;box-shadow:inset 0 0 0 7px var(--face),inset 0 0 0 11px var(--rim-c),var(--shadow);transition:transform .45s var(--ease-out)}.ds-board strong{display:flex;align-items:center;gap:.4em;font-size:1.6rem;font-weight:900;line-height:1.05}.ds-board span{display:block;margin-top:6px;font-weight:600;font-size:1rem}.ds-arr{width:1em;height:1em;fill:currentColor;transition:transform .45s var(--ease-out)}a.ds-board::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.26) 50%,transparent 62%);background-size:260% 100%;background-position:130% 0;transition:background-position .8s var(--ease-out)}a.ds-board:hover{transform:translateY(-3px)}a.ds-board:hover::after,a.ds-board:focus-visible::after{background-position:-30% 0}a.ds-board:hover .ds-arr,a.ds-board:focus-visible .ds-arr{transform:translateX(6px)}a.ds-board:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}"
+    },
+    {
+      "name": "Temporary Sign",
+      "kind": "card",
+      "refersTo": "board-temporary",
+      "description": "Yellow sign for work in progress only; black rim and legend.",
+      "html": "<a class=\"ds-board ds-board--yellow\" href=\"#\"><strong>Work in progress</strong><span>Building CivicServe at ICEP</span></a>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-board{--face:var(--green);--rim-c:var(--sign-white);position:relative;display:block;padding:28px 32px;border-radius:16px;background:var(--face);color:var(--sign-white);text-decoration:none;overflow:hidden;box-shadow:inset 0 0 0 7px var(--face),inset 0 0 0 11px var(--rim-c),var(--shadow);transition:transform .45s var(--ease-out)}.ds-board strong{display:flex;align-items:center;gap:.4em;font-size:1.6rem;font-weight:900;line-height:1.05}.ds-board span{display:block;margin-top:6px;font-weight:600;font-size:1rem}.ds-arr{width:1em;height:1em;fill:currentColor;transition:transform .45s var(--ease-out)}a.ds-board::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.26) 50%,transparent 62%);background-size:260% 100%;background-position:130% 0;transition:background-position .8s var(--ease-out)}a.ds-board:hover{transform:translateY(-3px)}a.ds-board:hover::after,a.ds-board:focus-visible::after{background-position:-30% 0}a.ds-board:hover .ds-arr,a.ds-board:focus-visible .ds-arr{transform:translateX(6px)}a.ds-board:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}.ds-board--yellow{--face:var(--yellow);--rim-c:var(--black);color:var(--black)}.ds-board--yellow span{color:var(--yellow-ink)}a.ds-board--yellow:focus-visible{outline-color:var(--sign-white)}"
+    },
+    {
+      "name": "Attraction Sign",
+      "kind": "card",
+      "refersTo": "board-attraction",
+      "description": "Brown sign for achievements and certifications.",
+      "html": "<a class=\"ds-board ds-board--brown\" href=\"#\"><strong>2nd Place</strong><span>Tshwane Varsity Hackathon 2026</span></a>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-board{--face:var(--green);--rim-c:var(--sign-white);position:relative;display:block;padding:28px 32px;border-radius:16px;background:var(--face);color:var(--sign-white);text-decoration:none;overflow:hidden;box-shadow:inset 0 0 0 7px var(--face),inset 0 0 0 11px var(--rim-c),var(--shadow);transition:transform .45s var(--ease-out)}.ds-board strong{display:flex;align-items:center;gap:.4em;font-size:1.6rem;font-weight:900;line-height:1.05}.ds-board span{display:block;margin-top:6px;font-weight:600;font-size:1rem}.ds-arr{width:1em;height:1em;fill:currentColor;transition:transform .45s var(--ease-out)}a.ds-board::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.26) 50%,transparent 62%);background-size:260% 100%;background-position:130% 0;transition:background-position .8s var(--ease-out)}a.ds-board:hover{transform:translateY(-3px)}a.ds-board:hover::after,a.ds-board:focus-visible::after{background-position:-30% 0}a.ds-board:hover .ds-arr,a.ds-board:focus-visible .ds-arr{transform:translateX(6px)}a.ds-board:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}.ds-board--brown{--face:var(--brown)}.ds-board--brown span{color:var(--brown-ink)}"
+    },
+    {
+      "name": "Email Me Sign (primary action)",
+      "kind": "button",
+      "refersTo": "board-information",
+      "description": "Blue information sign used as the primary call to action.",
+      "html": "<a class=\"ds-board ds-board--blue\" href=\"#\"><strong style=\"font-size:2rem\">Email me <svg class=\"ds-arr\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M1 9.2h12.6V3.4L23 12l-9.4 8.6v-5.8H1z\"/></svg></strong><span style=\"color:var(--blue-ink)\">Open to work, based in Pretoria</span></a>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-board{--face:var(--green);--rim-c:var(--sign-white);position:relative;display:block;padding:28px 32px;border-radius:16px;background:var(--face);color:var(--sign-white);text-decoration:none;overflow:hidden;box-shadow:inset 0 0 0 7px var(--face),inset 0 0 0 11px var(--rim-c),var(--shadow);transition:transform .45s var(--ease-out)}.ds-board strong{display:flex;align-items:center;gap:.4em;font-size:1.6rem;font-weight:900;line-height:1.05}.ds-board span{display:block;margin-top:6px;font-weight:600;font-size:1rem}.ds-arr{width:1em;height:1em;fill:currentColor;transition:transform .45s var(--ease-out)}a.ds-board::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.26) 50%,transparent 62%);background-size:260% 100%;background-position:130% 0;transition:background-position .8s var(--ease-out)}a.ds-board:hover{transform:translateY(-3px)}a.ds-board:hover::after,a.ds-board:focus-visible::after{background-position:-30% 0}a.ds-board:hover .ds-arr,a.ds-board:focus-visible .ds-arr{transform:translateX(6px)}a.ds-board:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}.ds-board--blue{--face:var(--blue)}"
+    },
+    {
+      "name": "Status Plate",
+      "kind": "chip",
+      "refersTo": "plate",
+      "description": "Small plate hung under a sign carrying its status or context.",
+      "html": "<p class=\"ds-plate\">In progress</p> <p class=\"ds-plate ds-plate--brown\">2nd Place</p> <p class=\"ds-plate ds-plate--yellow\">WIL internship</p>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-plate{--face:var(--sign-white);--rim-c:var(--black);display:inline-block;margin:6px;padding:10px 18px 8px;border-radius:9px;background:var(--face);color:var(--black);font-weight:700;font-size:.95rem;line-height:1.35;box-shadow:inset 0 0 0 3px var(--face),inset 0 0 0 5px var(--rim-c),var(--shadow)}.ds-plate--brown{--face:var(--brown);--rim-c:var(--sign-white);color:var(--sign-white)}.ds-plate--yellow{--face:var(--yellow)}"
+    },
+    {
+      "name": "Km Post",
+      "kind": "custom",
+      "refersTo": "km-post",
+      "description": "White kilometre post marking each section on the lane line.",
+      "html": "<span class=\"ds-km\"><small>KM</small>1</span>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-km{display:inline-flex;flex-direction:column;align-items:center;width:58px;padding:7px 0 5px;background:var(--sign-white);color:var(--black);border-radius:8px;box-shadow:inset 0 0 0 2px var(--sign-white),inset 0 0 0 4px var(--black);font-weight:900;font-size:1.7rem;line-height:1;font-variant-numeric:tabular-nums lining-nums}.ds-km small{font-size:.62rem;letter-spacing:.1em;font-weight:800;margin-bottom:2px}"
+    },
+    {
+      "name": "Tech Marker",
+      "kind": "chip",
+      "refersTo": "marker",
+      "description": "White tab listing a technology on a green route sign.",
+      "html": "<div class=\"ds-wrap\"><span class=\"ds-marker\">Python</span><span class=\"ds-marker\">FastAPI</span><span class=\"ds-marker\">React</span></div>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-wrap{display:flex;gap:8px;padding:16px;background:var(--green);border-radius:12px}.ds-marker{padding:5px 10px 3px;border-radius:6px;background:var(--sign-white);color:var(--green-deep);font-weight:800;font-size:.84rem;line-height:1.3}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-contact",
+      "description": "RKM shield, bold section links with hover bar, blue Contact tab.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-shield\" href=\"#\">RKM</a><a class=\"ds-link\" href=\"#\">Projects</a><a class=\"ds-link\" href=\"#\">Skills</a><a class=\"ds-tab\" href=\"#\">Contact</a></nav>",
+      "css": ":host{--asphalt:#1b1d1c;--road-ink:#a9ada7;--sign-white:#f3f3ee;--green:#0a6b3c;--green-ink:#cfe5d7;--green-deep:#064d2a;--yellow:#f2c300;--yellow-ink:#3d3100;--brown:#6a3a1e;--brown-ink:#ecd6c6;--blue:#1d4f9e;--blue-ink:#d6e2f5;--black:#121312;--ease-out:cubic-bezier(.16,1,.3,1);--shadow:0 24px 48px -26px rgba(0,0,0,.75),0 4px 10px -6px rgba(0,0,0,.5);font-family:Overpass,'Segoe UI',system-ui,sans-serif}.ds-nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:16px;background:var(--asphalt);color:var(--sign-white)}.ds-nav a{color:inherit;text-decoration:none}.ds-shield{display:inline-grid;place-items:center;min-width:68px;height:40px;padding:2px 12px 0;background:var(--green);border-radius:8px;box-shadow:inset 0 0 0 3px var(--green),inset 0 0 0 5px var(--sign-white);font-weight:900;letter-spacing:.1em}.ds-link{font-weight:800;font-size:.98rem;padding:6px 0;border-bottom:3px solid transparent;transition:border-color .25s var(--ease-out)}.ds-link:hover{border-color:var(--sign-white)}.ds-tab{font-weight:800;padding:7px 14px 5px;border-radius:8px;background:var(--blue);box-shadow:inset 0 0 0 3px var(--blue),inset 0 0 0 5px var(--sign-white)}.ds-tab:hover{background:#2660bb;box-shadow:inset 0 0 0 3px #2660bb,inset 0 0 0 5px var(--sign-white)}.ds-nav a:focus-visible{outline:3px solid var(--yellow);outline-offset:4px;border-radius:6px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Route Signage",
+    "overview": "The page is a road at night. An asphalt ground runs edge to edge and the only light on it comes from signs: rounded sign plates with an inset retroreflective rim, set in a highway-gothic face (Overpass) and read at speed. A white dashed lane line runs down the left of the page with kilometre posts at each section, and a fixed odometer reads out the visitor's position (KM 0 to 5) as they scroll. Content is placed on signs by meaning, the way a road authority would: green direction boards for primary routes, yellow temporary signs for work in progress, brown attraction signs for achievements, and blue information signs for contact and education.\n\nDensity is low and the scale is high. Hierarchy comes from sign size and type weight (900 for headings, 800 for destinations, 600 for sign copy), never from ornament. Signs stack in blocks with hard gaps on a 12-column route grid. Motion is mechanical and sparing: the main board unfolds once on load, one lead sign per section flips up once as it enters view, and arrows nudge forward on hover. Under reduced motion everything is already settled.\n\nThe world was chosen to refuse the dark hero, intro paragraph and card-grid developer template. Signs are not cards: they have a face colour that carries meaning, a rim, posts or plates, and drawn pictograms.",
+    "keyCharacteristics": [
+      "Asphalt ground end to end with a faint fractal-noise grain; nothing else is light except signs.",
+      "Four sign faces with fixed meanings: green, yellow, brown, blue.",
+      "Inset rim on every sign: face-colour gap, then a white rim (black on yellow).",
+      "Overpass at 600 to 900, tight display leading, letter-spacing 0 on headings.",
+      "Tabular lining figures for every km, year and date.",
+      "Drawn SVG arrows and pictograms; separators are short lane dashes, not glyphs.",
+      "One lane line, km posts, and an odometer as the page's spine."
+    ],
+    "rules": [
+      {
+        "name": "The Signs Are the Only Light Rule",
+        "body": "The ground is always asphalt. Any light or saturated surface must be a sign, plate, post or marker; there are no tinted section backgrounds or light panels.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sign Code Rule",
+        "body": "Face colour carries meaning and is never chosen for variety: green = direction and primary routes, yellow = temporary or work in progress, brown = attractions and achievements, blue = information and contact. A new surface picks its face by what the content is.",
+        "section": "colors"
+      },
+      {
+        "name": "The Matching Ink Rule",
+        "body": "Secondary text on a face uses that face's own ink (`green-ink`, `yellow-ink`, `brown-ink`, `blue-ink`), never a grey and never reduced opacity.",
+        "section": "colors"
+      },
+      {
+        "name": "The Scale Is Reading Order Rule",
+        "body": "Size follows the order a driver would read: name, destinations, section, sign title, sign copy. Nothing smaller outranks anything larger.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero Tracking Rule",
+        "body": "Display, headline and title text sit at letter-spacing 0. Tracking is only added to small uppercase sign furniture.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Column of Figures Rule",
+        "body": "Every km, distance, year and date uses tabular lining numerals (`font-variant-numeric: tabular-nums lining-nums`) and is kept whole with `white-space: nowrap`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Inset Rim Rule",
+        "body": "Every sign face carries its rim inside its own edge: a gap of face colour, then a white rim (black on yellow). Rims are never outer borders and never omitted.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** place every piece of content on a sign, plate, post or marker over the asphalt ground.",
+      "**Do** choose the sign face by meaning: green direction, yellow work in progress, brown achievement, blue information or contact.",
+      "**Do** give every sign its inset rim and the shared sign cast.",
+      "**Do** set km, years, dates and distances in tabular lining figures and keep them unbroken.",
+      "**Do** draw arrows, pictograms and separators as SVG or CSS shapes, and rotate the one arrow for direction.",
+      "**Do** keep motion to one flip-up per section's lead sign, the main-board unfold and arrow nudges, all settled under reduced motion.",
+      "**Do** keep the Email me sign directly after the main board on narrow screens."
+    ],
+    "donts": [
+      "**Don't** introduce light page backgrounds, tinted section bands or translucent glass panels.",
+      "**Don't** use a sign colour decoratively or for a meaning outside its code (for example, yellow for an achievement).",
+      "**Don't** draw rims as outer borders or drop them on any sign face.",
+      "**Don't** add a second typeface or set headings with positive tracking.",
+      "**Don't** use font glyphs (middots, arrows, emoji) where the system draws a shape.",
+      "**Don't** animate more than one sign per section or repeat the flip on re-entry."
+    ]
+  }
+}

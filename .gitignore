@@ -1,0 +1,5 @@
+# Impeccable design working files (screenshots, decision sketches, scratch)
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/tmp/
+.impeccable/config.local.json
