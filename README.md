@@ -38,9 +38,10 @@ python -m http.server 8000
 3. Under **Build and deployment**, choose **Deploy from a branch**, then pick `main` and `/ (root)`.
 4. The site goes live at `https://<your-username>.github.io/<repo-name>/`.
 
-## Adding your photo
+## Photos
 
-Save a head-and-shoulders photo as `assets/profile.jpg`. A portrait crop (4:5, at least 400 × 500 px) works best. It appears in the frame on the main green sign. Until the file exists, the frame shows the RKM monogram.
+- **Portrait:** `assets/profile.jpg` (4:5, 480 × 600 px) appears in the frame on the main green sign. To replace it, save a new head-and-shoulders crop at the same name. If the file is missing, the frame shows the RKM monogram.
+- **Events:** `assets/photos/` holds the event photos shown under Education (4:5, 640 × 800 px). To add one, copy a `<li class="snap">` block in `index.html`, point it at the new file and write a caption that only states what the event was.
 
 ## Updating content
 

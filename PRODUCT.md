@@ -48,7 +48,8 @@ Primary pitch: **Full Stack Developer**. DevOps, IoT and AI support that story r
 - Certifications: AWS Foundations of Prompt Engineering (2026), IBM Cybersecurity Fundamentals (2026), AWS Academy Graduate – Cloud Foundations (2025).
 - Education: Diploma in Computer Science (Extended), TUT, 2023–2026; NSC, Princess High School, 2020.
 - Languages: Setswana (home language, confirmed by the user 2026-12-07), English (fluent), Afrikaans (basic).
-- Headshot: slot built on the main board, expecting `assets/profile.jpg` (user will supply). Until then the slot shows the RKM monogram.
+- Headshot: `assets/profile.jpg`, supplied by the user 2026-12-08 (direct-to-camera, plain wall).
+- Event photos (supplied 2026-12-08), in `assets/photos/`: AWS Summit Johannesburg, MEF Convocation & Awards, and a TUT Institute for the Future of Work event (caption read from the lanyard; user to confirm). Captions state only what the signage shows.
 - Tech logos: Simple Icons (CC0), rendered solid white like sign pictograms (user's choice). Tools with no official Simple Icons logo (Jakarta EE, GlassFish, Paystack, Aiven, Google AI Studio, LLMs) stay text-only; never substitute a related brand's logo.
 - **Absent, never fabricate:** project screenshots, live demo URLs, repository links per project, testimonials, metrics (users, uptime, performance numbers), employer logos.
 
