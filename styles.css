@@ -616,6 +616,36 @@ svg { display: block; }
 .live:hover .arr, .live:focus-visible .arr { --nudge: 6px; }
 .route--quarter .live { font-size: 1.05rem; }
 
+/* ---------- Landing-page backdrop on project signs ----------
+   The live site's landing page is printed across the top of the sign face,
+   inside the rim, in the face's own colour (luminosity blend) so the sign
+   code still reads. It fades into the face, and the sign copy starts in the
+   fade, so the screenshot's own text never sits behind sign text. */
+.board--shot {
+  --shot-h: .5;                                   /* backdrop height / sign width */
+  isolation: isolate;
+  padding-top: calc(var(--shot-h) * 100% - 1.5rem);  /* % of width: tracks the backdrop */
+}
+.board--shot::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  top: calc(var(--rim-gap) + var(--rim));
+  left: calc(var(--rim-gap) + var(--rim));
+  right: calc(var(--rim-gap) + var(--rim));
+  aspect-ratio: 1 / var(--shot-h);
+  border-radius: calc(var(--r) - var(--rim-gap) - var(--rim) + 2px) calc(var(--r) - var(--rim-gap) - var(--rim) + 2px) 0 0;
+  background: var(--shot) var(--shot-pos, 0 0) / cover no-repeat;
+  filter: grayscale(1) contrast(1.1);
+  mix-blend-mode: luminosity;
+  opacity: .62;
+  -webkit-mask-image: linear-gradient(180deg, #000 45%, transparent 96%);
+          mask-image: linear-gradient(180deg, #000 45%, transparent 96%);
+  transition: opacity .6s var(--ease-out);
+}
+.route--quarter .board--shot { --shot-h: .62; }
+.route:hover .board--shot::before,
+.board--shot:focus-within::before { opacity: .85; }
+@media (prefers-reduced-motion: reduce) { .board--shot::before { transition: none; } }
+
 /* ---------- Events: photos on brown attraction boards ---------- */
 .events { grid-column: 1 / -1; min-width: 0; }
 .events-h { font-size: 1rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--road-ink); margin-bottom: 14px; }
